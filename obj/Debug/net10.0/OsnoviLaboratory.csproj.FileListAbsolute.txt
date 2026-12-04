@@ -1,0 +1,15 @@
+C:\Users\monke\source\repos\OsnoviLaboratory\OsnoviLaboratory\bin\Debug\net10.0\OsnoviLaboratory.exe
+C:\Users\monke\source\repos\OsnoviLaboratory\OsnoviLaboratory\bin\Debug\net10.0\OsnoviLaboratory.deps.json
+C:\Users\monke\source\repos\OsnoviLaboratory\OsnoviLaboratory\bin\Debug\net10.0\OsnoviLaboratory.runtimeconfig.json
+C:\Users\monke\source\repos\OsnoviLaboratory\OsnoviLaboratory\bin\Debug\net10.0\OsnoviLaboratory.dll
+C:\Users\monke\source\repos\OsnoviLaboratory\OsnoviLaboratory\bin\Debug\net10.0\OsnoviLaboratory.pdb
+C:\Users\monke\source\repos\OsnoviLaboratory\OsnoviLaboratory\obj\Debug\net10.0\OsnoviLaboratory.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\monke\source\repos\OsnoviLaboratory\OsnoviLaboratory\obj\Debug\net10.0\OsnoviLaboratory.AssemblyInfoInputs.cache
+C:\Users\monke\source\repos\OsnoviLaboratory\OsnoviLaboratory\obj\Debug\net10.0\OsnoviLaboratory.AssemblyInfo.cs
+C:\Users\monke\source\repos\OsnoviLaboratory\OsnoviLaboratory\obj\Debug\net10.0\OsnoviLaboratory.csproj.CoreCompileInputs.cache
+C:\Users\monke\source\repos\OsnoviLaboratory\OsnoviLaboratory\obj\Debug\net10.0\OsnoviLaboratory.dll
+C:\Users\monke\source\repos\OsnoviLaboratory\OsnoviLaboratory\obj\Debug\net10.0\refint\OsnoviLaboratory.dll
+C:\Users\monke\source\repos\OsnoviLaboratory\OsnoviLaboratory\obj\Debug\net10.0\OsnoviLaboratory.pdb
+C:\Users\monke\source\repos\OsnoviLaboratory\OsnoviLaboratory\obj\Debug\net10.0\OsnoviLaboratory.genruntimeconfig.cache
+C:\Users\monke\source\repos\OsnoviLaboratory\OsnoviLaboratory\obj\Debug\net10.0\ref\OsnoviLaboratory.dll
+C:\Users\monke\source\repos\OsnoviLaboratory\OsnoviLaboratory\obj\Debug\net10.0\OsnoviLa.FE83E13A.Up2Date
